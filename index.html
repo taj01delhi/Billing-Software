@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Free Bill - Professional. Global. Free.</title>
+    <style>
+
+.hero-section {
+    margin-top: 20px;   /* adjust value: 10px / 20px / 30px */
+}
+.hero-section {
+    margin-top: 20px; /* adjust value: 10px / 20px / 30px */
+}
+
+/* mobile header gap */
+@media (max-width: 768px) {
+    .hero-section {
+        margin-top: 12px;
+            }
+}
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Top info strip above header */
+        .info-strip {
+    padding: 0;
+}
+
+.info-strip-inner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.info-strip-image {
+    max-width: 1480px;           /* shared width with hero */
+    margin: 40px auto;           /* white space above/below + sides */
+    border-radius: 28px;         /* same curve as hero */
+    overflow: hidden;            /* clip image to rounded corners */
+}
+
+.info-strip-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}     
+
+        .info-strip-content {
+            flex: 1;
+            max-width: 460px;
+            font-size: 13px;
+            line-height: 1.6;
+            color: #111827;
+        }
+
+        .info-strip-content h2 {
+            font-size: 26px;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .info-strip-content h2 span {
+            display: block;
+        }
+
+        .info-strip-content strong {
+            font-weight: 600;
+        }
+
+        .info-strip-content p {
+            margin-bottom: 8px;
+        }
+
+        .info-strip-content a {
+            color: #111827;
+        }
+
+        .info-strip-content a:hover {
+            color: #7ed957;
+        }
+
+        @media (max-width: 768px) {
+            .info-strip {
+                padding: 32px 0;
+            }
+
+            .info-strip-inner {
+                flex-direction: column;
+                padding: 0 20px;
+                gap: 24px;
+            }
+
+            .info-strip-content {
+                max-width: none;
+            }
+            }
+            @media (max-width: 768px) {
+    .info-strip {
+        padding: 0;                 /* remove outer gaps */
+    }
+
+    .info-strip-inner {
+        padding: 0;
+        margin: 0;
+    }
+
+    .info-strip-image {
+        max-width: 95%;        /* inset slightly from edges on mobile */
+        margin: 12px auto 0;     /* vertical + horizontal space */
+        border-radius: 28px;   /* keep same curve on all sides */
+        overflow: hidden;
+        
+    }
+
+    .info-strip-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+}
+
+
+
+
+        .content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .text-content {
+            flex: 1;
+            z-index: 2;
+        }
+
+        .text-content h2 {
+            font-size: 90px;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 40px;
+            color: #7ed957;
+            text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #1a1f4d;
+            color: white;
+            padding: 18px 34px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 400;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 10px 30px rgba(26, 31, 77, 0.35);
+            /* Desktop: pin the button near the lower-left, but slightly inset from the edge. */
+            position: absolute;
+            left: 132px;
+            /* shifted right from 40px */
+            bottom: 500px;
+        }
+
+        /* Additional button variant for mid-side position (same look, different position) */
+        .cta-button-middle {
+            position: absolute;
+            top: 43%;
+            /* place a bit above the green container on desktop */
+            left: 80px;
+            /* align horizontally with bottom button */
+            bottom: auto;
+            /* clear bottom so height does not stretch */
+            transform: translateY(-50%);
+            /* only vertical centering */
+            /* all visual styles (padding, font-size, radius, colors) come from .cta-button */
+        }
+
+        .cta-button:hover {
+            /* Slight lift and scale on hover/press for the bottom button */
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 18px 28px rgba(26, 31, 77, 0.45);
+        }
+
+        /* Middle button: same subtle lift as bottom, but keep vertical centering */
+        .cta-button-middle:hover {
+            transform: translateY(calc(-50% - 2px)) scale(1.02);
+            box-shadow: 0 18px 28px rgba(26, 31, 77, 0.45);
+        }
+
+        /* Click state uses same transform as hover so position doesn't jump */
+        .cta-button:active {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 18px 28px rgba(26, 31, 77, 0.45);
+        }
+
+        .cta-button-middle:active {
+            transform: translateY(calc(-50% - 2px)) scale(1.02);
+            box-shadow: 0 18px 28px rgba(26, 31, 77, 0.45);
+        }
+
+        .cta-button::after {
+            content: '→';
+            font-size: 24px;
+        }
+
+        /* (floating keyframes removed – movement only on hover now) */
+
+        .phone-mockup {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+
+        .phone {
+            width: 320px;
+            height: 650px;
+            background: #1a1a1a;
+            border-radius: 45px;
+            padding: 12px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+            position: relative;
+            transform: rotate(-5deg) translateY(20px);
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            background: white;
+            border-radius: 35px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 30px;
+            background: #1a1a1a;
+            border-radius: 0 0 20px 20px;
+            z-index: 3;
+        }
+
+        .invoice-preview {
+            width: 100%;
+            height: 100%;
+            background: white;
+            padding: 20px;
+            font-size: 6px;
+            overflow: hidden;
+        }
+
+        .invoice-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .invoice-logo {
+            width: 25px;
+            height: 25px;
+            background: linear-gradient(135deg, #7ed957 0%, #6bc943 100%);
+            border-radius: 3px;
+        }
+
+        .invoice-title {
+            font-weight: bold;
+            font-size: 8px;
+        }
+
+        .invoice-body {
+            margin-top: 10px;
+        }
+
+        .invoice-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 3px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        @media (max-width: 1200px) {
+            .text-content h2 {
+                font-size: 70px;
+            }
+
+            .decorative-circle {
+                width: 450px;
+                height: 450px;
+            }
+
+            .phone {
+                width: 280px;
+                height: 570px;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* On mobile, keep button position fixed (no hover/click movement) */
+            .cta-button,
+            .cta-button-middle {
+                transition: box-shadow 0.25s ease;
+                /* ignore transform transitions */
+            }
+
+            .cta-button:hover,
+            .cta-button:active {
+                transform: none;
+                box-shadow: 0 10px 30px rgba(26, 31, 77, 0.35);
+            }
+
+            .cta-button-middle:hover,
+            .cta-button-middle:active {
+                transform: translateY(-50%);
+                box-shadow: 0 10px 30px rgba(26, 31, 77, 0.35);
+            }
+
+            /* Hero content: align to left so button sits under the text area */
+            .content-wrapper {
+                flex-direction: column;
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .text-content {
+                width: 100%;
+                padding-left: 24px;
+                /* align with left text area but give more room on the right */
+            }
+
+            .text-content h2 {
+                font-size: 40px;
+                line-height: 1.1;
+            }
+
+            .cta-button {
+                /* Mobile: place button between "Always Free" and green cards */
+                left: 58px;
+                transform: none;
+                top: 88%;
+                bottom: auto;
+                padding: 6px 28px;
+                font-size: 18px;
+                max-width: calc(150% - 48px);
+            }
+
+            /* On mobile, align middle button with bottom button (same left), just below "Always Free" text */
+            .cta-button-middle {
+                left: 18px;
+                /* same as .cta-button on mobile */
+                top: 34%;
+                /* nudged a bit higher above the green container */
+                bottom: auto;
+                transform: translateY(-50%);
+            }
+
+            .phone {
+                margin-top: 24px;
+                transform: rotate(0) translateY(0);
+            }
+
+            .decorative-circle {
+                right: 50%;
+                transform: translate(50%, -50%);
+                width: 350px;
+                height: 350px;
+            }
+        }
+
+        .hero-section {
+            background-image: url('bg img5.png');
+            /* Show full hero artwork without cropping */
+            background-size: contain;      /* fit whole image inside section */
+            background-position: center top;
+            background-repeat: no-repeat;
+
+            width: 100%;
+            max-width: 1480px;        /* tuned shared width */
+            height: auto;            
+            aspect-ratio: 3 / 2;
+            /* desktop artwork is 3:2 (1152x768) */
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            margin: 16px auto 0;         /* little gap below header, centered */
+            border-radius: 28px;         /* curved corners like explainer */
+            overflow: hidden;            /* clip background to curve */
+            position: relative;
+            border-radius: 28px;
+        }
+
+        /* Mobile-specific hero background override */
+        @media (max-width: 768px) {
+            .hero-section {
+                background-image: url('mobile bg.png');
+                /* Match the section ratio to the mobile artwork (2:3) so nothing is cropped */
+                aspect-ratio: 2 / 3;
+                padding: 24px 16px 24px;  /* equal space top & bottom on mobile */
+                background-size: cover;
+                background-position: center top;
+                background-repeat: no-repeat;
+
+                /* mobile-only layout tweaks: inset card like the second image */
+                max-width: 90%;          /* add side white space on phones */
+                margin: 12px auto 0;     /* gap from header + center horizontally */
+                border-radius: 28px;     /* keep same curve on all sides */
+                overflow: hidden;        /* clip background to curve */
+            }
+        }
+
+        /* Footer styles */
+        .efb-footer {
+            background: #f8fafc;
+            padding: 60px 0 28px;
+            border-top: 1px solid #e5e7eb;
+            color: #111827;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+
+        .efb-footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .efb-footer-columns {
+            display: flex;
+            justify-content: space-between;
+            gap: 80px;
+            margin-bottom: 32px;
+        }
+
+        .efb-footer-col {
+            flex: 1;
+        }
+
+        .efb-footer-col-right {
+            max-width: 420px;
+            text-align: right;
+        }
+
+        .efb-footer-heading {
+            font-size: 13px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 14px;
+        }
+
+        .efb-footer-link {
+            display: block;
+            font-size: 14px;
+            color: #111827;
+            text-decoration: none;
+            margin-bottom: 6px;
+            transition: color 0.2s ease;
+        }
+
+        .efb-footer-link:link,
+        .efb-footer-link:visited {
+            color: #111827;
+        }
+
+        .efb-footer-link:hover,
+        .efb-footer-link:active,
+        .efb-footer-link:focus {
+            color: #7ed957;
+            /* green like navigation */
+            text-decoration: none;
+        }
+
+        .efb-footer-bottom a:hover,
+        .efb-footer-bottom a:focus {
+            color: #7ed957;
+        }
+
+        .efb-social-btn:hover,
+        .efb-social-btn:focus {
+            background: #7ed957;
+            color: #000;
+        }
+
+        .efb-footer-social {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            margin-bottom: 14px;
+        }
+
+        .efb-social-btn {
+            width: 34px;
+            height: 34px;
+            background: #000;
+            color: #fff;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        .efb-footer-links-secondary {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            align-items: flex-end;
+        }
+
+        .efb-footer-bottom {
+            border-top: 1px solid #e5e7eb;
+            padding-top: 16px;
+            text-align: center;
+            font-size: 14px;
+            color: #4b5563;
+        }
+
+        .efb-powered-name {
+            color: #7ed957;
+            font-weight: 700;
+            margin-left: 4px;
+            text-decoration: none;
+        }
+
+        .efb-powered-name:hover {
+            text-decoration: underline;
+        }
+
+        .efb-footer-copy {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+
+        /* Responsive footer */
+        @media (max-width: 768px) {
+            .efb-footer {
+                padding: 40px 0 20px;
+            }
+
+            .efb-footer-inner {
+                padding: 0 20px;
+            }
+
+            .efb-footer-columns {
+                flex-direction: column;
+                gap: 28px;
+            }
+
+            .efb-footer-col-right,
+            .efb-footer-links-secondary,
+            .efb-footer-social {
+                text-align: left;
+                align-items: flex-start;
+                justify-content: flex-start;
+            }
+        }
+        /* ===== SHARED HEADER STYLES (MUST MATCH ALL PAGES) ===== */
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            background: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            position: relative;
+            z-index: 10;
+        }
+
+        .top-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .brand-link:hover {
+            text-decoration: none;
+        }
+
+        .logo-money {
+            height: 34px;
+            width: auto;
+        }
+
+        .brand-text h1 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+            color: #111827;
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            color: #6b7280;
+            text-transform: uppercase;
+        }
+
+.header-nav {
+            display: flex;
+            gap: 22px;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .header-nav a {
+            text-decoration: none;
+            font-size: 14px;
+            color: #111827;
+            font-weight: 500;
+        }
+
+        .header-nav a:hover {
+            color: #7ed957;
+        }
+
+        /* DONATION SECTION */
+        .header-donate {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .donate-group {
+            display: flex;
+            align-items: center;
+        }
+
+        .donate-currency {
+            padding: 8px 8px 8px 12px;
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-right: none;
+            border-radius: 4px 0 0 4px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .donate-input {
+            width: 50px;
+            padding: 8px 10px 8px 0;
+            border: 1px solid #e5e7eb;
+            border-left: none;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+            background: #fff;
+            text-align: left;
+            outline: none;
+        }
+
+        .donate-btn {
+            padding: 8px 14px;
+            background: #7ed957;
+            color: #fff;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .donate-btn:hover {
+            background: #6bc943;
+        }
+
+        @media (max-width: 768px) {
+            .main-header {
+                padding: 14px 20px;
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .header-nav {
+                position: static;
+                transform: none;
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+                order: 2;
+            }
+
+            .header-donate {
+                order: 3;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .brand-text h1 {
+                font-size: 18px;
+            }
+        }
+        /* ===== END SHARED HEADER STYLES ===== */
+
+        .container {
+            max-width: 900px;
+            margin: 120px auto 50px auto;
+            padding: 0 40px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        ol {
+            font-size: 18px;
+            line-height: 1.7;
+            padding-left: 22px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                max-width: 800px;
+                margin: 50px auto 50px auto;
+                padding: 0 40px;
+            }
+
+            h1 {
+                font-size: 22px;
+                font-weight: 600;
+                margin-bottom: 30px;
+            }
+
+            ol {
+                font-size: 16px;
+                line-height: 1.7;
+                padding-left: 22px;
+                margin: 0;
+            }
+
+            li {
+                margin-bottom: 6px;
+            }
+
+            .invoice-explain-img {
+                width: 100%;
+                height: 100%;
+                max-width: 100%;
+                object-fit: cover;
+                display: block;
+            }
+        }
+        .donation-popup-title {
+  display: flex;
+  align-items: center;   /* vertical center */
+  justify-content: center; /* optional: center whole line */
+  gap: 8px;              /* space between text & logo */
+}
+
+.logo-money {
+  height: 22px;          /* adjust as needed */
+  width: auto;  
+}
+.logo-money {
+  transform: translateY(1px); /* try -1px or +1px */
+}
+
+
+    </style>
+</head>
+
+<body>
+<!-- Donation Popup Modal -->
+<div id="donationPopup" class="donation-popup-overlay" style="display: none;">
+  <div class="donation-popup-modal">
+    <button class="donation-popup-close" onclick="closeDonationPopup()">&times;</button>
+    <h3 class="donation-popup-title">
+  Support 
+  <img src="favicon.png" class="logo-money" alt="Easy Free Bill">
+  EasyFreeBill
+</h3>
+
+    <!-- Donation Input Group -->
+    <div class="donation-popup-inputs">
+      <div class="donate-group popup-donate-group">
+        <span class="donate-currency">$</span>
+        <input type="text" class="donate-input" id="popupDonateUSD" value="5" oninput="updatePayPalAmount()">
+        <span class="donate-btn-display">donate</span>
+      </div>
+    </div>
+    
+    <!-- PayPal Button Container -->
+    <div id="paypal-button-container"></div>
+  </div>
+</div>
+
+<style>
+/* Donation Popup Styles */
+.donation-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donation-popup-modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  max-width: 420px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.donation-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: #666;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #fff;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.donation-popup-close:hover {
+  background: #333;
+}
+
+.donation-popup-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #111827;
+}
+
+.donation-popup-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.popup-donate-group {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.popup-donate-group .donate-input {
+  width: 80px;
+  text-align: center;
+}
+
+.donate-btn-display {
+  padding: 8px 14px;
+  background: #7ed957;
+  color: #fff;
+  border-radius: 0 4px 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: default;
+}
+
+#paypal-button-container {
+  margin: 15px 0 30px 0;
+}
+
+.donation-popup-powered {
+  font-size: 13px;
+  color: #666;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+.paypal-text {
+  color: #003087;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.paypal-text-pal {
+  color: #009cde;
+  font-weight: 600;
+  font-style: italic;
+}
+
+@media (max-width: 480px) {
+  .donation-popup-modal {
+    padding: 25px 20px;
+    margin: 15px;
+  }
+  
+  .donation-popup-inputs {
+    gap: 10px;
+  }
+}
+</style>
+
+<script src="https://www.paypal.com/sdk/js?client-id=AS9RNUe4A6hHHiAbF12v4hQyvWAwkbewK22geGJpuzHot-YaOJG1ehhzDaKBOTZNwYj9MQTjDR1G9yXC&currency=USD"></script>
+
+<script>
+let paypalRendered = false;
+
+// Open donation popup
+function openDonationPopup() {
+  // Sync amount from header to popup
+  var headerAmount = document.getElementById('donateUSD').value;
+  document.getElementById('popupDonateUSD').value = headerAmount;
+  
+  document.getElementById('donationPopup').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  
+  // Render PayPal buttons if not already rendered
+  if (!paypalRendered && typeof paypal !== 'undefined') {
+    renderPayPalButtons();
+  }
+}
+
+// Update PayPal amount when input changes
+function updatePayPalAmount() {
+  // PayPal buttons will use the current input value
+}
+
+// Close donation popup
+function closeDonationPopup() {
+  document.getElementById('donationPopup').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+// Close popup when clicking outside
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('donationPopup').addEventListener('click', function(e) {
+    if (e.target === this) {
+      closeDonationPopup();
+    }
+  });
+});
+
+// Render PayPal buttons
+function renderPayPalButtons() {
+  paypal.Buttons({
+    style: {
+      layout: 'vertical',
+      color: 'gold',
+      shape: 'rect',
+      label: 'paypal'
+    },
+    createOrder: function (data, actions) {
+      const amount = document.getElementById("popupDonateUSD").value || '5';
+      return actions.order.create({
+        purchase_units: [{
+          description: "Support EasyFreeBill",
+          amount: { value: amount }
+        }]
+      });
+    },
+    onApprove: function (data, actions) {
+      return actions.order.capture().then(function (details) {
+        alert("Thank you for supporting EasyFreeBill, " + details.payer.name.given_name);
+        closeDonationPopup();
+      });
+    },
+    onError: function (err) {
+      console.error("PayPal Error:", err);
+      alert("PayPal payment failed. Please try again.");
+    }
+  }).render('#paypal-button-container');
+  paypalRendered = true;
+}
+
+// Pay USD from popup - triggers PayPal checkout
+function payUSDPopup() {
+  const amount = document.getElementById("popupDonateUSD").value;
+  if (!amount || isNaN(amount) || amount <= 0) {
+    alert("Enter a valid amount");
+    return;
+  }
+  // Trigger PayPal payment directly
+  if (typeof paypal !== 'undefined') {
+    paypal.Buttons({
+      createOrder: function(data, actions) {
+        return actions.order.create({
+          purchase_units: [{
+            description: "Support EasyFreeBill",
+            amount: { value: amount }
+          }]
+        });
+      },
+      onApprove: function(data, actions) {
+        return actions.order.capture().then(function(details) {
+          alert("Thank you for supporting EasyFreeBill, " + details.payer.name.given_name);
+          closeDonationPopup();
+        });
+      },
+      onError: function(err) {
+        console.error("PayPal Error:", err);
+        alert("PayPal payment failed. Please try again.");
+      }
+    }).render('#paypal-button-container').then(function() {
+      // Auto-click the PayPal button
+      var btn = document.querySelector('#paypal-button-container .paypal-button');
+      if (btn) btn.click();
+    });
+  }
+}
+
+// Pay USD from header (opens popup)
+function payUSD() {
+  // Copy value from header to popup
+  const headerAmount = document.getElementById("donateUSD").value;
+  document.getElementById("popupDonateUSD").value = headerAmount;
+  openDonationPopup();
+}
+
+// Pay INR from popup
+function payINRPopup() {
+  var amount = document.getElementById("popupDonateINR").value;
+  if (!amount || amount <= 0) {
+    alert("Please enter valid amount");
+    return;
+  }
+  var options = {
+    key: "rzp_live_y7o2ba4KuuhilE",
+    amount: amount * 100,
+    currency: "INR",
+    name: "EasyFreeBill",
+    description: "Support Donation",
+    handler: function (response) {
+      alert("Payment Successful!\nPayment ID: " + response.razorpay_payment_id);
+      closeDonationPopup();
+    },
+    prefill: { name: "", email: "" },
+    theme: { color: "#7ed957" }
+  };
+  var rzp = new Razorpay(options);
+  rzp.open();
+}
+</script>
+
+    <header class="main-header">
+
+
+  <div class="top-left">
+  <a href="index.html" class="brand-link">
+    <img src="favicon.png" class="logo-money" alt="Easy Free Bill">
+    <div class="brand-text">
+      <h1>Easy Free Bill</h1>
+      <span>PROFESSIONAL. GLOBAL. FREE.</span>
+    </div>
+  </a>
+</div>
+
+
+  <nav class="header-nav">
+    <a href="index.html">Home</a>
+   	 <a href="history.html">History</a>
+    <a href="Invoicing Guide.html">Invoicing Guide</a>
+    <a href="index (1).html">Invoice</a>
+  </nav>
+  <div class="header-donate">
+    <div class="donate-group">
+      <span class="donate-currency">₹</span>
+      <input type="text" class="donate-input" id="donateINR" value="350">
+      <button class="donate-btn" onclick="payINRDirect()">Donate</button>
+    </div>
+    <div class="donate-group">
+      <span class="donate-currency">$</span>
+      <input type="text" class="donate-input" id="donateUSD" value="5">
+      <button class="donate-btn" onclick="openDonationPopup()">donate</button>
+    </div>
+  </div>
+</header>
+
+
+    <section class="hero-section">
+        <div class="dot-pattern"></div>
+        <div class="decorative-circle"></div>
+
+        <div class="content-wrapper">
+            <div class="text-content">
+                <a href="index (1).html" class="cta-button">Generate Invoice</a>
+            </div>
+        </div>
+
+        
+
+    </section>
+    <div class="container">
+        <h1>How to create an invoice online.</h1>
+
+        <ol>
+            <li>Fill in your company information and contact information, date and invoice number.</li>
+            <li>Include descriptions of the work completed and agreed rates.</li>
+            <li>Add tax and calculate the amount due, noting payment terms.</li>
+            <li>Download your invoice as PDF.</li>
+            <li>Send the invoice to your client and get paid.</li>
+        </ol>
+    </div>
+
+
+    <!-- Top info section above footer -->
+    <section class="info-strip">
+        <div class="info-strip-inner">
+            <div class="info-strip-image">
+                <!-- replace src with your actual image file for the numbered invoice -->
+                <div class="info-strip-image">
+    <img src="1 img bk.png" alt="Invoice explained" class="invoice-explain-img">
+</div>        
+            
+            
+    </section>
+    
+
+    <!-- Footer -->
+     
+    <footer class="efb-footer">      
+        <div class="efb-footer-inner">
+            <div class="efb-footer-columns">
+                <div class="efb-footer-col">
+                    <h4 class="efb-footer-heading">USE INVOICE GENERATOR</h4>
+                    <a href="index (1).html?type=tax" class="efb-footer-link">Invoice Template</a>
+                    <a href="index (1).html?type=quotation" class="efb-footer-link">Quotation Template</a>
+                    <a href="index (1).html?type=proforma" class="efb-footer-link">Proforma Template</a>
+                </div>
+                <div class="efb-footer-col">
+                    <h4 class="efb-footer-heading">RESOURCES</h4>
+                    <a href="Invoicing Guide.html" class="efb-footer-link">Invoicing Guide</a>
+                    <a href="#help" class="efb-footer-link">Help</a>
+                    <a href="#release-notes" class="efb-footer-link">Release Notes</a>
+                </div>
+                <div class="efb-footer-col efb-footer-col-right">
+                    <p class="efb-footer-copy">© 2026 EasyFreeBill.com</p>
+                    <div class="efb-footer-social">
+                        <!-- Facebook -->
+                        <a href="#" class="efb-social-btn" aria-label="Facebook">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M14 3h2.5V1H14a4.5 4.5 0 0 0-4.5 4.5V8H7v2.5h2.5V21H12v-10.5h3L15.5 8H12V5.5A2.5 2.5 0 0 1 14 3z" />
+                            </svg>
+                        </a>
+
+                        <!-- X (Twitter) -->
+                         <a href="#" class="efb-social-btn" aria-label="X">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.213-6.817-5.965 6.817H1.68l7.73-8.84L1.25 2.25h6.828l4.713 6.231 5.453-6.231Zm-1.16 17.52h1.833L7.07 4.126H5.107L17.084 19.77Z"/>
+              </svg>
+            </a>
+                        <!-- Instagram -->
+                        <a href="#" class="efb-social-btn" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3.5" y="3.5" width="17" height="17" rx="5" ry="5" />
+                                <circle cx="12" cy="12" r="4.2" />
+                                <circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="#" class="efb-social-btn" aria-label="LinkedIn">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M5 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+                                <rect x="4" y="9" width="3" height="11" rx="0.5" />
+                                <path d="M11 9h2.6l.1 1.4c.6-1 1.6-1.6 3-1.6C19 8.8 20 10 20 12.3V20h-3v-7.1c0-1-.5-1.6-1.4-1.6-.9 0-1.6.5-1.6 1.7V20h-3V9z" />
+                            </svg>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a href="#" class="efb-social-btn" aria-label="YouTube">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <!-- Outer rounded rectangle like YouTube frame -->
+                                <rect x="4" y="6.5" width="16" height="11" rx="3" ry="3" />
+                                <!-- Play triangle -->
+                                <polygon points="11 9.5 15 12 11 14.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="efb-footer-links-secondary">
+                        <a href="terms and condition.html" class="efb-footer-link">Terms And conditions</a>
+                        <a href="Privacy Policy.html" class="efb-footer-link">Privacy Policy</a>
+                        <a href="#cookies" class="efb-footer-link">Cookie Settings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="efb-footer-bottom">
+            <span>Powered by</span>
+            <a href="#" class="efb-powered-name">EasyFreeBill</a>
+        </div>
+    </footer>
+
+    <script>
+      (function () {
+        var header = document.querySelector('.main-header');
+        if (!header) return;
+
+        // Decode URL so "index%20(1).html" matches "index (1).html" in href
+        var current = decodeURIComponent(window.location.pathname.split('/').pop() || 'index.html');
+
+        header.addEventListener('click', function (e) {
+          if (!e.target || !e.target.closest) return;
+          var link = e.target.closest('a');
+          if (!link) return;
+
+          var href = (link.getAttribute('href') || '').trim();
+          if (!href) return;
+
+          // Ignore external links
+          if (/^https?:/i.test(href) || href.indexOf('mailto:') === 0 || href.indexOf('tel:') === 0) {
+            return;
+          }
+
+          var baseHref = href.split('#')[0];
+          if (!baseHref) return;
+
+          if (baseHref === current || (current === '' && baseHref === 'index.html')) {
+            e.preventDefault();
+            try {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            } catch (err) {
+              window.scrollTo(0, 0);
+            }
+          }
+        });
+      })();
+    </script>
+ <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+ <script>
+function payINRDirect() {
+  var amount = document.getElementById("donateINR").value;
+  if (!amount || amount <= 0) {
+    alert("Please enter valid amount");
+    return;
+  }
+  var options = {
+    key: "rzp_live_y7o2ba4KuuhilE",
+    amount: amount * 100,
+    currency: "INR",
+    name: "EasyFreeBill",
+    description: "Support Donation",
+    handler: function (response) {
+      alert("Payment Successful!\nPayment ID: " + response.razorpay_payment_id);
+    },
+    prefill: { name: "", email: "" },
+    theme: { color: "#7ed957" }
+  };
+  var rzp = new Razorpay(options);
+  rzp.open();
+}
+</script>
+
+</body>
+</html>

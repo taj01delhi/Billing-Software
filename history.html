@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy Free Bill – History</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+          Roboto, Ubuntu, 'Helvetica Neue', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f9fafb;
+        font-size: 14px;
+        color: #111827;
+      }
+
+      /* Shared header style matching main site */
+      .site-header {
+        border-bottom: 1px solid #e5e5e5;
+        background: #ffffff;
+      }
+
+      /* ===== SHARED HEADER STYLES (MUST MATCH ALL PAGES) ===== */
+      /* ===== SHARED HEADER STYLES (MUST MATCH ALL PAGES) ===== */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+.top-left {
+  display: flex;
+  align-items: center;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-link:hover {
+  text-decoration: none;
+}
+
+.logo-money {
+  height: 34px;
+  width: auto;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.brand-text span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.header-nav {
+  display: flex;
+  gap: 30px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header-nav a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #111827;
+  font-weight: 500;
+}
+
+.header-nav a:hover {
+  color: #008c7a;
+}
+
+/* DONATION SECTION */
+.header-donate {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.donate-group {
+  display: flex;
+  align-items: center;
+}
+
+.donate-currency {
+  padding: 8px 8px 8px 12px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.donate-input {
+  width: 50px;
+  padding: 8px 10px 8px 0;
+  border: 1px solid #e5e7eb;
+  border-left: none;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  background: #fff;
+  text-align: left;
+  outline: none;
+}
+
+.donate-btn {
+  padding: 8px 14px;
+  background: #7ed957;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.donate-btn:hover {
+  background: #6bc943;
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    padding: 14px 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .header-nav {
+    position: static;
+    transform: none;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    order: 2;
+  }
+
+  .header-donate {
+    order: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .brand-text h1 {
+    font-size: 18px;
+  }
+}
+/* ===== END SHARED HEADER STYLES ===== */
+
+.efb-footer {
+  background: #f8fafc;
+  padding: 60px 0 28px;
+  border-top: 1px solid #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+.efb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.efb-footer-columns {
+  display: flex;
+  gap: 80px;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.efb-footer-col {
+  flex: 1;
+}
+
+.efb-footer-col-right {
+  max-width: 420px;
+  text-align: right;
+}
+
+.efb-footer-heading {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.efb-footer-link {
+  display: block;
+  font-size: 14px;
+  color: #111827;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.efb-footer-link:hover {
+  color: #7ed957;
+}
+
+.efb-footer-copy {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.efb-footer-social {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.efb-social-btn {
+  width: 34px;
+  height: 34px;
+  background: #000;
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.efb-social-btn:hover {
+  background: #7ed957;
+  color: #000;
+}
+
+.efb-footer-links-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.efb-footer-bottom {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.efb-powered-name {
+  color: #7ed957;
+  font-weight: 700;
+  margin-left: 4px;
+  text-decoration: none;
+}
+
+.efb-powered-name:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .efb-footer-inner {
+    padding: 0 20px;
+  }
+
+  .efb-footer-columns {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .efb-footer-col-right,
+  .efb-footer-social,
+  .efb-footer-links-secondary {
+    align-items: flex-start;
+    text-align: left;
+    justify-content: flex-start;
+  }
+}
+
+/* TERMS & CONDITIONS PAGE */
+
+.terms-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.terms-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.terms-box h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.terms-updated {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.terms-box h3 {
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+.terms-box p,
+.terms-box li {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.terms-box ul {
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  .terms-box {
+    padding: 25px;
+  }
+
+  .terms-box h2 {
+    font-size: 26px;
+  }
+}
+
+/* =========================
+   MOBILE FIX – TERMS PAGE
+   ========================= */
+
+@media (max-width: 768px) {
+  /* TERMS CONTAINER FIX (header uses shared mobile styles) */
+  .terms-container {
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .terms-box {
+    padding: 22px 18px;
+    border-radius: 12px;
+  }
+
+  .terms-box h2 {
+    font-size: 24px;
+  }
+
+  .terms-updated {
+    font-size: 13px;
+  }
+
+  .terms-box h3 {
+    font-size: 18px;
+    margin-top: 20px;
+  }
+}
+  .terms-box p,
+  .terms-box li {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 420px) {
+
+  .header-nav {
+    gap: 14px;
+  }
+
+  .header-nav a {
+    font-size: 13px;
+  }
+
+  .terms-box {
+    padding: 20px 15px;
+  }
+
+  .terms-box h2 {
+    font-size: 22px;
+  }
+}
+      /* ===== END SHARED HEADER STYLES ===== */
+
+      .page-wrapper {
+        max-width: 1100px;
+        margin: 30px auto 40px;
+        padding: 24px 24px 32px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 24px;
+      }
+      .subtitle {
+        margin: 0 0 18px;
+        font-size: 14px;
+        color: #4b5563;
+      }
+
+      .history-actions-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .history-actions-bar button {
+        padding: 0.6rem 1.2rem;
+        border-radius: 999px;
+        border: none;
+        background: #7ccc1d;
+        color: #ffffff;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 0.9rem;
+      }
+      .history-actions-bar button.secondary {
+        background: #f3f4f6;
+        color: #111827;
+      }
+      .history-actions-bar button.secondary:hover {
+        background: #e5e7eb;
+      }
+
+      .history-table-wrapper {
+        margin-top: 8px;
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+      }
+      .history-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+      }
+      .history-table th,
+      .history-table td {
+        border-bottom: 1px solid #e5e7eb;
+        padding: 10px 12px;
+        text-align: left;
+        white-space: nowrap;
+      }
+      .history-table th {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #6b7280;
+        background: #f9fafb;
+      }
+.history-table td.history-total {
+        text-align: center;   /* center value under TOTAL */
+        padding-right: 18px;  /* space between total value and first action button */
+      }
+      .history-table th.total-col {
+        text-align: center;   /* center TOTAL label */
+        padding-right: 0;
+      }
+.history-table th.actions-col {
+        text-align: center;   /* center ACTIONS label */
+        padding-left: 0;
+        padding-right: 0;
+        transform: translateX(-26px); /* nudge label slightly left (above Edit) */
+      }
+.history-actions {
+        text-align: center;   /* center action buttons in the column */
+      }
+      .history-actions button {
+        margin-left: 6px;
+        padding: 0.3rem 0.9rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        border: none;
+        cursor: pointer;
+      }
+      .history-actions button.view {
+        background: #111827;
+        color: #ffffff;
+      }
+      .history-actions button.edit {
+        background: #0f766e;
+        color: #ffffff;
+      }
+      .history-actions button.delete {
+        background: #fee2e2;
+        color: #b91c1c;
+      }
+
+      .history-empty {
+        margin-top: 0.5rem;
+        font-size: 0.95rem;
+        color: #6b7280;
+      }
+
+      @media (max-width: 768px) {
+        .page-wrapper {
+          margin: 16px;
+          padding: 16px;
+          box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+        }
+      }
+
+      /* Footer styles (shared) */
+      .efb-footer {
+        background: #f8fafc;
+        padding: 60px 0 28px;
+        border-top: 1px solid #e5e7eb;
+        color: #111827;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      }
+
+      .efb-footer-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+
+      .efb-footer-columns {
+        display: flex;
+        justify-content: space-between;
+        gap: 80px;
+        margin-bottom: 32px;
+      }
+
+      .efb-footer-col {
+        flex: 1;
+      }
+
+      .efb-footer-col-right {
+        max-width: 420px;
+        text-align: right;
+      }
+
+      .efb-footer-heading {
+        font-size: 13px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #6b7280;
+        margin-bottom: 14px;
+      }
+
+      .efb-footer-link {
+        display: block;
+        font-size: 14px;
+        color: #111827;
+        text-decoration: none;
+        margin-bottom: 6px;
+        transition: color 0.2s ease;
+      }
+
+      .efb-footer-link:link,
+      .efb-footer-link:visited {
+        color: #111827;
+      }
+
+      .efb-footer-link:hover,
+      .efb-footer-link:active,
+      .efb-footer-link:focus {
+        color: #7ed957;
+        text-decoration: none;
+      }
+
+      .efb-footer-bottom a:hover,
+      .efb-footer-bottom a:focus {
+        color: #7ed957;
+      }
+
+      .efb-social-btn:hover,
+      .efb-social-btn:focus {
+        background: #7ed957;
+        color: #000;
+      }
+
+      .efb-footer-social {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        margin-bottom: 14px;
+      }
+
+      .efb-social-btn {
+        width: 34px;
+        height: 34px;
+        background: #000;
+        color: #fff;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        text-decoration: none;
+      }
+
+      .efb-footer-links-secondary {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        align-items: flex-end;
+      }
+
+      .efb-footer-bottom {
+        border-top: 1px solid #e5e7eb;
+        padding-top: 16px;
+        text-align: center;
+        font-size: 14px;
+        color: #4b5563;
+      }
+
+      .efb-powered-name {
+        color: #7ed957;
+        font-weight: 700;
+        margin-left: 4px;
+        text-decoration: none;
+      }
+
+      .efb-powered-name:hover {
+        text-decoration: underline;
+      }
+
+      .efb-footer-copy {
+        font-size: 14px;
+        color: #6b7280;
+        margin-bottom: 10px;
+      }
+
+@media (max-width: 768px) {
+        .efb-footer {
+          padding: 40px 0 20px;
+        }
+
+        .efb-footer-inner {
+          padding: 0 20px;
+        }
+
+        .efb-footer-columns {
+          flex-direction: column;
+          gap: 28px;
+        }
+
+        .efb-footer-col-right,
+        .efb-footer-links-secondary,
+        .efb-footer-social {
+          text-align: left;
+          align-items: flex-start;
+          justify-content: flex-start;
+        }
+      }
+
+      /* Donation Popup Styles */
+      .donation-popup-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .donation-popup-modal {
+        background: #fff;
+        border-radius: 12px;
+        padding: 30px 40px;
+        max-width: 420px;
+        width: 90%;
+        position: relative;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        text-align: center;
+      }
+      .donation-popup-close {
+        position: absolute;
+        top: 12px;
+        right: 16px;
+        background: #666;
+        border: none;
+        font-size: 18px;
+        cursor: pointer;
+        color: #fff;
+        line-height: 1;
+        padding: 4px 8px;
+        border-radius: 4px;
+        transition: background 0.2s ease;
+      }
+      .donation-popup-close:hover { background: #333; }
+      .donation-popup-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0 0 20px 0;
+        color: #111827;
+      }
+      .donation-popup-inputs {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+      .popup-donate-group { justify-content: center; display: flex; align-items: center; }
+      .popup-donate-group .donate-input { width: 80px; text-align: center; }
+      .donate-btn-display { padding: 8px 14px; background: #7ed957; color: #fff; border-radius: 0 4px 4px 0; font-size: 14px; font-weight: 500; cursor: default; }
+      #paypal-button-container { margin: 15px 0 30px 0; }
+      .donation-popup-powered {
+        font-size: 13px;
+        color: #666;
+        margin-top: 15px;
+        margin-bottom: 0;
+      }
+      .paypal-text { color: #003087; font-weight: 600; font-style: italic; }
+      .paypal-text-pal { color: #009cde; font-weight: 600; font-style: italic; }
+      @media (max-width: 480px) {
+        .donation-popup-modal { padding: 25px 20px; margin: 15px; }
+        .donation-popup-inputs { gap: 10px; }
+      }
+
+    </style>
+  </head>
+  <body>
+    <!-- Donation Popup Modal -->
+    <div id="donationPopup" class="donation-popup-overlay" style="display: none;">
+      <div class="donation-popup-modal">
+        <button class="donation-popup-close" onclick="closeDonationPopup()">&times;</button>
+        <h3 class="donation-popup-title">Support EasyFreeBill</h3>
+        <div class="donation-popup-inputs">
+          <div class="donate-group popup-donate-group">
+            <span class="donate-currency">$</span>
+            <input type="text" class="donate-input" id="popupDonateUSD" value="5">
+            <span class="donate-btn-display">donate</span>
+          </div>
+        </div>
+        <div id="paypal-button-container"></div>
+      </div>
+    </div>
+
+    <header class="main-header">
+    <div class="top-left">
+      <a href="index.html" class="brand-link">
+        <img src="favicon.png" class="logo-money" alt="Easy Free Bill" />
+        <div class="brand-text">
+          <h1>Easy Free Bill</h1>
+          <span>PROFESSIONAL. GLOBAL. FREE.</span>
+        </div>
+      </a>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="Invoicing Guide.html">Invoicing Guide</a>
+      <a href="index (1).html">Invoice</a>
+    </nav>
+    <div class="header-donate">
+      <div class="donate-group">
+        <span class="donate-currency">₹</span>
+        <input type="text" class="donate-input" id="donateINR" value="350">
+        <button class="donate-btn" onclick="payINRDirect()">Donate</button>
+      </div>
+      <div class="donate-group">
+        <span class="donate-currency">$</span>
+        <input type="text" class="donate-input" id="donateUSD" value="5">
+        <button class="donate-btn" onclick="openDonationPopup()">donate</button>
+      </div>
+    </div>
+  </header>
+
+
+    <main class="page-wrapper">
+      <h1>History</h1>
+      <p class="subtitle">
+        Invoices you generated recently in this browser. They are stored only on this device and
+        are not uploaded to any server.
+      </p>
+
+      <div class="history-actions-bar">
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="secondary" id="exportHistoryBtn">
+            Export
+          </button>
+          <button type="button" onclick="window.location.href='index (1).html'">
+            New Invoice
+          </button>
+        </div>
+        <button type="button" class="secondary" id="clearHistoryBtn">
+          Clear History (this browser)
+        </button>
+      </div>
+
+      <div id="historyEmpty" class="history-empty">
+        No invoices generated in this browser yet.
+      </div>
+
+      <div class="history-table-wrapper">
+        <table class="history-table" id="historyTable" style="display:none;">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Customer</th>
+              <th>Invoice #</th>
+              <th>Date</th>
+              <th>Due Date</th>
+              <th class="total-col">Total</th>
+              <th class="actions-col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <script>
+      const HISTORY_STORAGE_KEY = 'gstInvoiceHistory_v1';
+      const HISTORY_SELECTED_ID_KEY = 'gstInvoiceHistorySelectedId';
+      const HISTORY_SELECTED_MODE_KEY = 'gstInvoiceHistorySelectedMode';
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function loadInvoiceHistoryFromStorage() {
+        try {
+          const raw = window.localStorage.getItem(HISTORY_STORAGE_KEY);
+          if (!raw) return [];
+          const data = JSON.parse(raw);
+          return Array.isArray(data) ? data : [];
+        } catch (e) {
+          console.warn('Failed to read invoice history', e);
+          return [];
+        }
+      }
+
+      function saveInvoiceHistoryToStorage(list) {
+        try {
+          window.localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(list || []));
+        } catch (e) {
+          console.warn('Failed to save invoice history', e);
+        }
+      }
+
+      function renderInvoiceHistory(explicitList) {
+        const history = Array.isArray(explicitList) ? explicitList : loadInvoiceHistoryFromStorage();
+        const table = document.getElementById('historyTable');
+        const tbody = document.getElementById('historyTableBody');
+        const emptyState = document.getElementById('historyEmpty');
+        if (!table || !tbody || !emptyState) return;
+
+        if (!history.length) {
+          table.style.display = 'none';
+          emptyState.style.display = 'block';
+          return;
+        }
+
+        table.style.display = 'table';
+        emptyState.style.display = 'none';
+
+        tbody.innerHTML = history
+          .map((entry, index) => {
+            const customer = escapeHtml(entry.customer_name || '-');
+            const invNo = escapeHtml(entry.invoice_number || '-');
+            const date = escapeHtml(entry.invoice_date || (entry.created_at || '').slice(0, 10));
+            const due = escapeHtml(entry.due_date || '-');
+            const totalAmount =
+              typeof entry.total_amount === 'number'
+                ? entry.total_amount.toFixed(2)
+                : String(entry.total_amount || '');
+            const total = escapeHtml((entry.currency_symbol || '') + totalAmount);
+
+            return `
+              <tr data-history-id="${entry.id}">
+                <td>${index + 1}</td>
+                <td>${customer}</td>
+                <td>${invNo}</td>
+                <td>${date}</td>
+                <td>${due}</td>
+                <td class="history-total">${total}</td>
+                <td class="history-actions">
+                  <button type="button" class="view" data-history-action="view">View</button>
+                  <button type="button" class="edit" data-history-action="edit">Edit</button>
+                  <button type="button" class="delete" data-history-action="delete">Delete</button>
+                </td>
+              </tr>`;
+          })
+          .join('');
+      }
+
+      function clearHistory() {
+        if (!confirm('Clear all saved invoices from this browser?')) return;
+        saveInvoiceHistoryToStorage([]);
+        renderInvoiceHistory([]);
+      }
+
+      function toCsvRow(cols) {
+        return cols
+          .map((c) => {
+            const v = String(c ?? '');
+            if (/[",\n]/.test(v)) {
+              return '"' + v.replace(/"/g, '""') + '"';
+            }
+            return v;
+          })
+          .join(',');
+      }
+
+      function exportHistoryToCsv() {
+        const history = loadInvoiceHistoryFromStorage();
+        if (!history.length) {
+          alert('No invoices to export in this browser.');
+          return;
+        }
+
+        const header = [
+          'customer',
+          'type',
+          'number',
+          'date',
+          'due_date',
+          'currency',
+          'total',
+          'balance',
+          'notes',
+          'terms',
+          'item',
+          'description',
+          'quantity',
+          'unit_cost',
+          'discount',
+          'tax',
+          'shipping'
+        ];
+
+        const rows = [toCsvRow(header)];
+
+        history.forEach((entry) => {
+          const data = entry.payload || {};
+          const buyerName = (data.buyer && data.buyer.name) || '';
+          const invType = data.invoice_type === 'quotation' ? 'quote' : (data.invoice_type || 'invoice');
+          const currency = data.currency || '';
+          const total = data.totals && typeof data.totals.total_amount === 'number'
+            ? data.totals.total_amount.toFixed(2)
+            : '';
+          const notes = '';
+          const terms = data.terms_and_conditions || '';
+          const shipping = data.delivery_charges && typeof data.delivery_charges.base_amount === 'number'
+            ? data.delivery_charges.base_amount.toFixed(2)
+            : '0';
+
+          const items = Array.isArray(data.items) && data.items.length ? data.items : [null];
+
+          items.forEach((item) => {
+            const desc = item ? item.description || '' : '';
+            const qty = item && typeof item.quantity === 'number' ? item.quantity : '';
+            const unit = item && typeof item.rate === 'number' ? item.rate : '';
+            const discount = item && typeof item.discount_percent === 'number' ? item.discount_percent : '';
+            const taxRate = item && typeof item.gst_rate === 'number'
+              ? item.gst_rate
+              : item && typeof item.igst_rate === 'number'
+              ? item.igst_rate
+              : '';
+            const itemNo = item && item.sno != null ? item.sno : '';
+
+            rows.push(
+              toCsvRow([
+                buyerName,
+                invType,
+                data.invoice_number || '',
+                data.invoice_date || '',
+                data.due_date || '',
+                currency,
+                total,
+                '', // balance placeholder
+                notes,
+                terms,
+                itemNo,
+                desc,
+                qty,
+                unit,
+                discount,
+                taxRate,
+                shipping,
+              ])
+            );
+          });
+        });
+
+        const csvContent = rows.join('\r\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        const today = new Date().toISOString().slice(0, 10);
+        a.download = `invoices-${today}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        renderInvoiceHistory();
+
+        const table = document.getElementById('historyTable');
+        if (table) {
+          table.addEventListener('click', (event) => {
+            const target = event.target;
+            if (!target || !target.getAttribute) return;
+            const action = target.getAttribute('data-history-action');
+            if (!action) return;
+
+            const row = target.closest('tr');
+            const id = row && row.getAttribute('data-history-id');
+            if (!id) return;
+
+            if (action === 'view' || action === 'edit') {
+              // Remember which invoice to open and how, then go back to main invoice page.
+              try {
+                window.localStorage.setItem(HISTORY_SELECTED_ID_KEY, id);
+                window.localStorage.setItem(HISTORY_SELECTED_MODE_KEY, action === 'edit' ? 'edit' : 'view');
+              } catch (e) {
+                console.warn('Unable to persist selected history id', e);
+              }
+              window.location.href = 'index (1).html';
+            } else if (action === 'delete') {
+              const history = loadInvoiceHistoryFromStorage();
+              const filtered = history.filter((h) => h.id !== id);
+              saveInvoiceHistoryToStorage(filtered);
+              renderInvoiceHistory(filtered);
+            }
+          });
+        }
+
+        const clearBtn = document.getElementById('clearHistoryBtn');
+        if (clearBtn) clearBtn.addEventListener('click', clearHistory);
+
+        const exportBtn = document.getElementById('exportHistoryBtn');
+        if (exportBtn) exportBtn.addEventListener('click', exportHistoryToCsv);
+
+        // Prevent blink when clicking logo/name/Home on the same page
+        (function () {
+          const header = document.querySelector('.main-header');
+          if (!header) return;
+          // Decode URL so "history.html" with spaces or encoding matches nav href
+          const current = decodeURIComponent(window.location.pathname.split('/').pop() || 'index.html');
+
+          header.addEventListener('click', (e) => {
+            if (!e.target || !e.target.closest) return;
+            const link = e.target.closest('a');
+            if (!link) return;
+
+            const rawHref = (link.getAttribute('href') || '').trim();
+            if (!rawHref) return;
+
+            if (/^https?:/i.test(rawHref) || rawHref.startsWith('mailto:') || rawHref.startsWith('tel:')) {
+              return;
+            }
+
+            const baseHref = rawHref.split('#')[0];
+            if (!baseHref) return;
+
+            if (baseHref === current || (current === '' && baseHref === 'index.html')) {
+              e.preventDefault();
+              try {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              } catch (err) {
+                window.scrollTo(0, 0);
+              }
+            }
+          });
+        })();
+      });
+    </script>
+
+    <!-- Shared EasyFreeBill footer -->
+    <footer class="efb-footer">
+      <div class="efb-footer-inner">
+        <div class="efb-footer-columns">
+          <div class="efb-footer-col">
+            <h4 class="efb-footer-heading">USE INVOICE GENERATOR</h4>
+            <a href="index (1).html?type=tax" class="efb-footer-link">Invoice Template</a>
+            <a href="index (1).html?type=quotation" class="efb-footer-link">Quotation Template</a>
+            <a href="index (1).html?type=proforma" class="efb-footer-link">Proforma Template</a>
+          </div>
+          <div class="efb-footer-col">
+            <h4 class="efb-footer-heading">RESOURCES</h4>
+            <a href="Invoicing Guide.html" class="efb-footer-link">Invoicing Guide</a>
+            <a href="#help" class="efb-footer-link">Help</a>
+            <a href="Release Notes.html" class="efb-footer-link">Release Notes</a>
+          </div>
+          <div class="efb-footer-col efb-footer-col-right">
+            <p class="efb-footer-copy">© 2026 EasyFreeBill.com</p>
+            <div class="efb-footer-social">
+              <a href="#" class="efb-social-btn" aria-label="Facebook">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14 3h2.5V1H14a4.5 4.5 0 0 0-4.5 4.5V8H7v2.5h2.5V21H12v-10.5h3L15.5 8H12V5.5A2.5 2.5 0 0 1 14 3z" />
+                </svg>
+              </a>
+               <a href="#" class="efb-social-btn" aria-label="X">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.213-6.817-5.965 6.817H1.68l7.73-8.84L1.25 2.25h6.828l4.713 6.231 5.453-6.231Zm-1.16 17.52h1.833L7.07 4.126H5.107L17.084 19.77Z"/>
+              </svg>
+            </a>
+              <a href="#" class="efb-social-btn" aria-label="Instagram">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" ry="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="#" class="efb-social-btn" aria-label="LinkedIn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M5 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+                  <rect x="4" y="9" width="3" height="11" rx="0.5" />
+                  <path d="M11 9h2.6l.1 1.4c.6-1 1.6-1.6 3-1.6C19 8.8 20 10 20 12.3V20h-3v-7.1c0-1-.5-1.6-1.4-1.6-.9 0-1.6.5-1.6 1.7V20h-3V9z" />
+                </svg>
+              </a>
+              <a href="#" class="efb-social-btn" aria-label="YouTube">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="4" y="6.5" width="16" height="11" rx="3" ry="3" />
+                  <polygon points="11 9.5 15 12 11 14.5" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+            <div class="efb-footer-links-secondary">
+              <a href="#terms" class="efb-footer-link">Terms of Service</a>
+              <a href="Privacy Policy.html" class="efb-footer-link">Privacy Policy</a>
+              <a href="#cookies" class="efb-footer-link">Cookie Settings</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="efb-footer-bottom">
+        <span>Powered by</span>
+        <a href="index.html" class="efb-powered-name">EasyFreeBill</a>
+      </div>
+    </footer>
+
+    <!-- PayPal & Razorpay Scripts -->
+    <script src="https://www.paypal.com/sdk/js?client-id=AS9RNUe4A6hHHiAbF12v4hQyvWAwkbewK22geGJpuzHot-YaOJG1ehhzDaKBOTZNwYj9MQTjDR1G9yXC&currency=USD"></script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script>
+      let paypalRendered = false;
+
+      function openDonationPopup() {
+        var headerAmount = document.getElementById('donateUSD').value;
+        document.getElementById('popupDonateUSD').value = headerAmount;
+        document.getElementById('donationPopup').style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        if (!paypalRendered && typeof paypal !== 'undefined') {
+          renderPayPalButtons();
+        }
+      }
+
+      function closeDonationPopup() {
+        document.getElementById('donationPopup').style.display = 'none';
+        document.body.style.overflow = '';
+      }
+
+      function payINRDirect() {
+        var amount = document.getElementById('donateINR').value;
+        if (!amount || amount <= 0) {
+          alert('Please enter valid amount');
+          return;
+        }
+        var options = {
+          key: 'rzp_live_y7o2ba4KuuhilE',
+          amount: amount * 100,
+          currency: 'INR',
+          name: 'EasyFreeBill',
+          description: 'Support Donation',
+          handler: function(response) {
+            alert('Payment Successful!\nPayment ID: ' + response.razorpay_payment_id);
+          },
+          prefill: { name: '', email: '' },
+          theme: { color: '#7ed957' }
+        };
+        var rzp = new Razorpay(options);
+        rzp.open();
+      }
+
+      document.getElementById('donationPopup').addEventListener('click', function(e) {
+        if (e.target === this) closeDonationPopup();
+      });
+
+      function renderPayPalButtons() {
+        paypal.Buttons({
+          style: { layout: 'vertical', color: 'gold', shape: 'rect', label: 'paypal' },
+          createOrder: function(data, actions) {
+            const amount = document.getElementById('popupDonateUSD').value || '5';
+            return actions.order.create({
+              purchase_units: [{ description: 'Support EasyFreeBill', amount: { value: amount } }]
+            });
+          },
+          onApprove: function(data, actions) {
+            return actions.order.capture().then(function(details) {
+              alert('Thank you for supporting EasyFreeBill, ' + details.payer.name.given_name);
+              closeDonationPopup();
+            });
+          },
+          onError: function(err) {
+            console.error('PayPal Error:', err);
+            alert('PayPal payment failed. Please try again.');
+          }
+        }).render('#paypal-button-container');
+        paypalRendered = true;
+      }
+
+      function payUSDPopup() {
+        const amount = document.getElementById('popupDonateUSD').value;
+        if (!amount || isNaN(amount) || amount <= 0) {
+          alert('Enter a valid amount');
+          return;
+        }
+        if (typeof paypal !== 'undefined') {
+          paypal.Buttons({
+            createOrder: function(data, actions) {
+              return actions.order.create({
+                purchase_units: [{ description: 'Support EasyFreeBill', amount: { value: amount } }]
+              });
+            },
+            onApprove: function(data, actions) {
+              return actions.order.capture().then(function(details) {
+                alert('Thank you for supporting EasyFreeBill, ' + details.payer.name.given_name);
+                closeDonationPopup();
+              });
+            },
+            onError: function(err) {
+              console.error('PayPal Error:', err);
+              alert('PayPal payment failed. Please try again.');
+            }
+          }).render('#paypal-button-container');
+        }
+      }
+
+      function payINRPopup() {
+        var amount = document.getElementById('popupDonateINR').value;
+        if (!amount || amount <= 0) {
+          alert('Please enter valid amount');
+          return;
+        }
+        var options = {
+          key: 'rzp_live_y7o2ba4KuuhilE',
+          amount: amount * 100,
+          currency: 'INR',
+          name: 'EasyFreeBill',
+          description: 'Support Donation',
+          handler: function(response) {
+            alert('Payment Successful!\nPayment ID: ' + response.razorpay_payment_id);
+            closeDonationPopup();
+          },
+          prefill: { name: '', email: '' },
+          theme: { color: '#7ed957' }
+        };
+        var rzp = new Razorpay(options);
+        rzp.open();
+      }
+    </script>
+  </body>
+</html>

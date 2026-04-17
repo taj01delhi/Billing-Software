@@ -1,0 +1,319 @@
+/* Global base styles for legal/support pages (Terms of Service, etc.) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* HEADER CONTAINER (shared across pages) */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+/* Center navigation */
+.header-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* DONATION SECTION */
+.header-donate {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.donate-group {
+  display: flex;
+  align-items: center;
+}
+
+.donate-currency {
+  padding: 8px 8px 8px 12px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.donate-input {
+  width: 50px;
+  padding: 8px 10px 8px 0;
+  border: 1px solid #e5e7eb;
+  border-left: none;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  background: #fff;
+  text-align: left;
+  outline: none;
+}
+
+.donate-btn {
+  padding: 8px 14px;
+  background: #7ed957;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.donate-btn:hover {
+  background: #6bc943;
+}
+
+/* LEFT BRAND */
+.top-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-money {
+  height: 34px;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.brand-text span {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #6b7280;
+}
+
+/* NAVIGATION */
+.header-nav {
+  display: flex;
+  gap: 30px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header-nav a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #111827;
+  font-weight: 500;
+}
+
+.header-nav a:hover {
+  color: #008c7a;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .main-header {
+    padding: 14px 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header-nav {
+    position: static;
+    transform: none;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    order: 2;
+  }
+
+  .header-donate {
+    order: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .brand-text h1 {
+    font-size: 18px;
+  }
+}
+
+/* MAIN PAGE WRAPPER FOR TERMS/HELP PAGES */
+.page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.page h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.page p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+/* Shared footer styles (copied from other pages for consistency) */
+.efb-footer {
+  background: #f8fafc;
+  padding: 60px 0 28px;
+  border-top: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+.efb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.efb-footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+  margin-bottom: 32px;
+}
+
+.efb-footer-col {
+  flex: 1;
+}
+
+.efb-footer-col-right {
+  max-width: 420px;
+  text-align: right;
+}
+
+.efb-footer-heading {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.efb-footer-link {
+  display: block;
+  font-size: 14px;
+  color: #111827;
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: color 0.2s ease;
+}
+
+.efb-footer-link:link,
+.efb-footer-link:visited {
+  color: #111827;
+}
+
+.efb-footer-link:hover,
+.efb-footer-link:active,
+.efb-footer-link:focus {
+  color: #7ed957;
+  text-decoration: none;
+}
+
+.efb-footer-bottom a:hover,
+.efb-footer-bottom a:focus {
+  color: #7ed957;
+}
+
+.efb-social-btn:hover,
+.efb-social-btn:focus {
+  background: #7ed957;
+  color: #000;
+}
+
+.efb-footer-social {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.efb-social-btn {
+  width: 34px;
+  height: 34px;
+  background: #000;
+  color: #fff;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.efb-footer-links-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.efb-footer-bottom {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.efb-powered-name {
+  color: #7ed957;
+  font-weight: 700;
+  margin-left: 4px;
+  text-decoration: none;
+}
+
+.efb-powered-name:hover {
+  text-decoration: underline;
+}
+
+.efb-footer-copy {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .efb-footer {
+    padding: 40px 0 20px;
+  }
+
+  .efb-footer-inner {
+    padding: 0 20px;
+  }
+
+  .efb-footer-columns {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .efb-footer-col-right,
+  .efb-footer-links-secondary,
+  .efb-footer-social {
+    text-align: left;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}
